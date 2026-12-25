@@ -1,4 +1,4 @@
-# Fanbase Swap Widget Website Template
+# Swap Template
 
 ![Modern Neon Sci-Fi Fantasy Book Cover  copy](https://github.com/FanbaseLabs/React-Aggregate-ERC20-Swap/assets/145924938/277ca724-0bf4-4815-a4f9-12a26d467a69)
 
