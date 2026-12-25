@@ -1,15 +1,15 @@
 import React from 'react';
-import AggregationCryptoExchangeWidget from 'fanbase-aggregate-erc20-swap-widget';
+import FanbaseWidget from 'fanbase-swap';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
       <div className='flex justify-center'>
-        <div className='flex'>
-          <AggregationCryptoExchangeWidget 
-            appId='0x3946fb7bd818532c15370fe059de80783d3fae31070dd3e0730838fd20cb1aa5' // Access key from plan.fanase.io
-            chainId={80001} // Plan registered chain id
+        <div className='widget'>
+          <FanbaseWidget
+            appId='YOUR_APP_KEY' // App key from plan.fanbase.io
+            chainId={42161} // Network shown first: Arbitrum
           />
         </div>
       </div>

@@ -5,12 +5,12 @@
 This template helps you embed the Fanbase Swap Widget on a webpage.
 
 It renders a single swap widget in `src/App.tsx` with:
-- a fixed `appId`
-- `chainId={80001}`
+- `appId`: your App key. Get it on https://plan.fanbase.io and save your domain there, `localhost` for local development. Put the key in place of `YOUR_APP_KEY`
+- `chainId={42161}`: the network shown first, Arbitrum
 
 Documentation:
-- Fanbase swap widget docs: https://fanbase-io.gitbook.io/docs/reference/swap-widget-sdk/aggregate-swap-widget
-- Fanbase plans: https://www.plan.fanbase.io
+- Fanbase swap widget docs: https://fanbase-io.gitbook.io/docs/developers/widget
+- Fanbase plans: https://plan.fanbase.io
 
 ![PM-3](https://github.com/FanbaseLabs/React-Aggregate-ERC20-Swap/assets/145924938/58fb1d00-438f-494d-9c18-53dbc6549c1d)
 
@@ -25,6 +25,6 @@ In the project directory:
 
 ## Tech Stack
 
-- React 18 + TypeScript
+- React 19 + TypeScript
 - `react-scripts` (Create React App)
-- `fanbase-aggregate-erc20-swap-widget`
+- `fanbase-swap`
